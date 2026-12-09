@@ -1,7 +1,8 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: "Conventional and characteristic harmonic sequences across Brazilian choro, Western classical music and rock: tonal harmony in a Global South context"
+title: "Conventional and characteristic harmonic sequences across Brazilian choro, Western classical and rock: tonal harmony in a Global South context"
+slug: "conventional-and-characteristic-harmonic-sequences-across-brazilian-choro-western-classical-music-and-rock-tonal-harmony-in-a-global-south-context"
 event: "Third International Conference on Computational and Cognitive Musicology"
 event_url: https://digital.musicology.org/icccm2025/
 location: Aalborg, Denmark

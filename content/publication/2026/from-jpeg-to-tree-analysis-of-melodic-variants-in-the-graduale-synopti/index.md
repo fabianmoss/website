@@ -8,6 +8,7 @@ publication: "Shaping Early Music Research in the Digital Era: Case Studies on P
 publication_short: ""
 abstract: ""
 summary: ""
+doi: "10.1484/M.MUSAM-EB.5.158344"
 tags: ["plainchant", "digital humanities", "music encoding", "phylogenetics", "music theory"]
 categories: ["digital humanities"]
 accepted: true

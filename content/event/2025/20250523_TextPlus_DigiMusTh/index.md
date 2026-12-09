@@ -1,7 +1,8 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: "DigiMusTh: Aufbau einer offenen digitalen Sammlung historischer musiktheoretischer Texte aus dem deutschsprachigen Raum anhand von Beispielen aus dem 19. Jahrhundert"
+title: "Vorstellung Kooperationsprojekt „Aufbau einer offenen digitalen Sammlung historischer musiktheoretischer Texte aus dem deutschsprachigen Raum anhand von Beispielen aus dem 19. Jahrhundert (DigiMusTh)“"
+slug: "digimusth-aufbau-einer-offenen-digitalen-sammlung-historischer-musiktheoretischer-texte-aus-dem-deutschsprachigen-raum-anhand-von-beispielen-aus-dem-19.-jahrhundert"
 event: "Gesamttreffen der TA Collections"
 event_url:
 location: Online

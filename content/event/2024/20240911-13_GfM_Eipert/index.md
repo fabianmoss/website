@@ -1,7 +1,8 @@
 ---
 # Documentation: https://wowchemy.com/docs/managing-content/
 
-title: "Digital Paths Through History: Phylogenetic Analysis of Medieval Chants based on the Graduale Synopticum Dataset"
+title: "Digital Paths Through History: Phylogenetic Analysis of Medieval Chants from the Graduale Synopticum Data"
+slug: "digital-paths-through-history-phylogenetic-analysis-of-medieval-chants-based-on-the-graduale-synopticum-dataset"
 event: Jahrestagung der Gesellschaft für Musikforschung 2024
 event_url: https://www.hfmt-koeln.de/gfm24/
 location: Hochschule für Musik und Tanz Köln und Universität zu Köln
